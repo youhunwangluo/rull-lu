@@ -4,7 +4,7 @@
 [Mitm]
 hostname = *.ecoliving168.com,beijing2.xstore.qihu.com,eliteres.fanruan.com
 [Rewrite]
-^https?:\/\/ecoliving168\.com\/config(.*)? reject-array
+^https?:\/.*\/ecoliving168\.com\/config(.*)? reject-array
 ^https?:\/\/beijing2\.xstore\.qihu\.com\/.*\.gif reject-img
 ^https?:\/\/eliteres\.fanruan\.com\/office\/.*\.gif reject-img
 
