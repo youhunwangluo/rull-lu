@@ -4,7 +4,7 @@
 [Mitm]
 hostname = ecoliving168.com,beijing2.xstore.qihu.com,eliteres.fanruan.com
 [Rewrite]
-response if ${url} ~= /^https?:\/\/ecoliving168\.com\/config/ then response.return(reject-dict)
+response if ${url} ~= /^https?:\/\/ecoliving168\.com\/config/ then response.return(reject-img)
 response if ${url} ~= /^https?:\/\/beijing2\.xstore\.qihu\.com\/.*\.(gif|jpg|png)/ then response.return(reject-img)
 response if ${url} ~= /^https?:\/\/eliteres\.fanruan\.com\/office\/.*\.gif/ then response.return(reject-img)
 
