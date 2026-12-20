@@ -1,21 +1,13 @@
-#!name=广告返回空图插件
-#!desc=拦截指定接口返回 1px 透明图
+#!name=广告返回空图
+#!desc=新版rewrite
 #!author=test
-#!homepage=
+[Mitm]
+hostname = ecoliving168.com,beijing2.xstore.qihu.com,eliteres.fanruan.com
+[Rewrite]
+response if ${url} ~= /^https?:\/\/ecoliving168\.com\/config/ then return reject-dict
+response if ${url} ~= /^https?:\/\/beijing2\.xstore\.qihu\.com\/.*\.(gif|jpg|png)/ then return reject-img
+response if ${url} ~= /^https?:\/\/eliteres\.fanruan\.com\/office\/.*\.gif/ then return reject-img
 
-mitm:
-  enable: true
-  host:
-    - ecoliving168.com
-    - shturl.cc/xvxHm5PtZin0zH
-    - eliteres.fanruan.com
-
-rewrite:
-  # 你要的 /config 接口
-  - ^https?:\/\/ecoliving168\.com\/config(.*)? reject-img
-  # 另外两条 gif 广告
-  - ^https?:\/\/beijing2\.xstore\.qihu\.com\/.*\.(gif|jpg|png) reject-img
-  - ^https?:\/\/eliteres\.fanruan\.com\/office\/.*\.gif reject-img
 
 
 
