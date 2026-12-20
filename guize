@@ -13,7 +13,7 @@ DOMAIN-SUFFIX,ecoliving168.com,REJECT-DROT
 
 
 [Rewrite]
-^https?:\/\/beijing2\.xstore\.qihu\.com\/.*\.gif reject-img
+^https?:\/\/beijing2\.xstore\.qihu\.com\/.*\.(gif|jpg) reject-img
 ^https?:\/\/eliteres\.fanruan\.com\/office\/.*\.gif reject-img
 
 
