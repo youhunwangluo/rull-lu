@@ -1,6 +1,6 @@
-URL-REGEX,^https?:\/\/ecoliving168\.com\/config(.*)?,reject-array
-URL-REGEX,^https?:\/\/beijing2\.xstore\.qihu\.com\/.*\.(gif|jpg|png),reject-img
-URL-REGEX,^https?:\/\/eliteres\.fanruan\.com\/office\/.*\.gif,reject-img
+URL-REGEX,^https?:\/\/ecoliving168\.com\/config(.*)?,REJECT-ARRAY
+URL-REGEX,^https?:\/\/beijing2\.xstore\.qihu\.com\/.*\.(gif|jpg|png),REJECT-IMG
+URL-REGEX,^https?:\/\/eliteres\.fanruan\.com\/office\/.*\.gif,REJECT-IMG
 
 
 
