@@ -2,10 +2,10 @@
 #!desc=新版rewrite
 #!author=test
 [Mitm]
-hostname = beijing2.xstore.qihu.com,eliteres.fanruan.com
+hostname = *.ecoliving168.com,beijing2.xstore.qihu.com,eliteres.fanruan.com
 [Rewrite]
-#^https?:\/\/ecoliving168\.com\/config(.*)? reject-array
-^https?:\/\/beijing2\.xstore\.qihu\.com\/.*\.(gif|jpg|png) reject-img
+^https?:\/\/ecoliving168\.com\/config(.*)? reject-array
+^https?:\/\/beijing2\.xstore\.qihu\.com\/.*\.gif reject-img
 ^https?:\/\/eliteres\.fanruan\.com\/office\/.*\.gif reject-img
 
 
