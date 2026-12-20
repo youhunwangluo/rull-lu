@@ -2,7 +2,7 @@
 #!desc=新版rewrite
 #!author=test
 [Mitm]
-hostname = ecoliving168.com,beijing2.xstore.qihu.com,eliteres.fanruan.com
+hostname = *.ecoliving168.com,beijing2.xstore.qihu.com,eliteres.fanruan.com
 [Rewrite]
 ^https?:\/\/ecoliving168\.com\/config(.*)? reject-img
 ^https?:\/\/beijing2\.xstore\.qihu\.com\/.*\.(gif|jpg|png) reject-img
