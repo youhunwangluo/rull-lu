@@ -1,1 +1,40 @@
+URL-REGEX,^https?:\/\/ecoliving168\.com\/config(.*)?,reject-img
 
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+## `DOMAIN`：完整域名精确匹配
+## `DOMAIN-SUFFIX`：域名后缀（最常用）
+## `DOMAIN-WILDCARD`（build 1008+）：`* ? []` 通配域名
+## `DOMAIN-KEYWORD`：域名包含关键词
+## `IP-CIDR` / `IP-CIDR6`：IPv4 / IPv6 网段
+## `IP-ASN`：AS 号
+## `GEOIP`：国家 / 地区 IP 库
+## `DEST-PORT`：目标端口
+## `PROTOCOL`：协议（udp /tcp）
+## `URL-REGEX`：正则匹配完整 URL（仅 http/https）
+## `USER-AGENT`：UA 头，支持通配
+
+
+## reject	直接断开连接，不给 HTTP 响应
+## reject-200	返回 200 状态，响应体是空
+## reject-img	返回 200，返回 1×1 透明图片（广告图常用，不会显示裂图）
+## reject-dict	返回 200，返回 {} 空 JSON 对象
+## reject-array	返回 200，返回 [] 空 JSON 数组
+## 302 目标地址	临时重定向，浏览器会跟随跳转
+## 307 目标地址	内部重定向，保留请求方法（POST 不会自动改成 GET）
+## header-add	新增请求头
+## header-del	删除指定请求头
+## header-replace	完整替换一条请求头
+## header-replace-regex	正则方式替换请求头内容
+## 响应体替换 "old" "new"	匹配内容替换返回 body
