@@ -7,14 +7,12 @@ hostname = *.ecoliving168.com,beijing2.xstore.qihu.com,eliteres.fanruan.com
 
 
 [Rule]
-URL-REGEX,^https?:\/\/ecoliving168\.com\/config(.*)?,REJECT-DICT
-URL-REGEX,^https?:\/\/beijing2\.xstore\.qihu\.com\/.*\.(gif|jpg|png),REJECT-IMG
-URL-REGEX,^https?:\/\/eliteres\.fanruan\.com\/office\/.*\.gif,REJECT-IMG
+URL-REGEX,^https?:\/\/.*ecoliving168\.com\/config(.*)?,REJECT-DICT
+
 
 
 
 [Rewrite]
-^https?:\/\/(.*)?ecoliving168\.com\/config(.*)? reject-array
 ^https?:\/\/beijing2\.xstore\.qihu\.com\/.*\.gif reject-img
 ^https?:\/\/eliteres\.fanruan\.com\/office\/.*\.gif reject-img
 
