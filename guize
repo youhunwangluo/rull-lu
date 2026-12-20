@@ -1,7 +1,21 @@
-URL-REGEX,^https?:\/\/ecoliving168\.com\/config(.*)?,REJECT-ARRAY
-URL-REGEX,^https?:\/\/beijing2\.xstore\.qihu\.com\/.*\.(gif|jpg|png),REJECT-IMG
-URL-REGEX,^https?:\/\/eliteres\.fanruan\.com\/office\/.*\.gif,REJECT-IMG
+#!name=广告返回空图插件
+#!desc=拦截指定接口返回 1px 透明图
+#!author=test
+#!homepage=
 
+mitm:
+  enable: true
+  host:
+    - ecoliving168.com
+    - shturl.cc/xvxHm5PtZin0zH
+    - eliteres.fanruan.com
+
+rewrite:
+  # 你要的 /config 接口
+  - ^https?:\/\/ecoliving168\.com\/config(.*)? reject-img
+  # 另外两条 gif 广告
+  - ^https?:\/\/beijing2\.xstore\.qihu\.com\/.*\.(gif|jpg|png) reject-img
+  - ^https?:\/\/eliteres\.fanruan\.com\/office\/.*\.gif reject-img
 
 
 
