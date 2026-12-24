@@ -8,7 +8,7 @@ hostname = *.ecoliving168.com,beijing2.xstore.qihu.com,eliteres.fanruan.com
 
 [Rule]
 DOMAIN,app-v1.ecoliving168.com,REJECT-DROP
-
+DOMAIN-SUFFIX,lilithgame.com,DIRECT
 
 
 
